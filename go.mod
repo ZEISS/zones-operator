@@ -28,7 +28,7 @@ tool (
 require (
 	github.com/spf13/cobra v1.10.2
 	github.com/zeiss/pkg v0.2.4
-	helm.sh/helm/v3 v3.22.1
+	helm.sh/helm/v3 v3.22.2
 	k8s.io/api v0.37.3
 	k8s.io/apiextensions-apiserver v0.37.3
 	k8s.io/apimachinery v0.37.3
