@@ -788,7 +788,7 @@ require (
 	honnef.co/go/tools v0.8.2 // indirect
 	howett.net/plist v1.0.1 // indirect
 	k8s.io/apiserver v0.37.4 // indirect
-	k8s.io/code-generator v0.37.4 // indirect
+	k8s.io/code-generator v0.38.0 // indirect
 	k8s.io/component-base v0.37.4 // indirect
 	k8s.io/component-helpers v0.37.1 // indirect
 	k8s.io/gengo/v2 v2.0.0-20260408192533-25e2208e0dc3 // indirect
